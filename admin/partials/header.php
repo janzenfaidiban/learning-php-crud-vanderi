@@ -14,9 +14,10 @@
         <h1>Admin Area</h1>
         <?php if (isset($_GET['page'])) { ?>
         <nav>
-            <a href="index.php?page=home">Dashboard</a>
+            <a href="index.php?page=dashboard">Dashboard</a>
             <a href="index.php?page=user_manage">Kelola User</a>
             <a href="index.php?page=gallery_manage">Kelola Galeri</a>
+            <a href="index.php?page=contact">Kontak</a>
             
             <a href="../index.php" class="logout">Logout</a>
         </nav>
