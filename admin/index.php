@@ -14,11 +14,11 @@
             case 'dashboard':
                 include "pages/dashboard.php";
                 break;
-            case 'profile':
-                include "pages/profile.php";
+            case 'user_manage':
+                include "pages/user_manage.php";
                 break;
-            case 'gallery':
-                include "pages/gallery.php";
+            case 'gallery_manage':
+                include "pages/gallery_manage.php";
                 break;
             case 'contact':
                 include "pages/contact.php";
